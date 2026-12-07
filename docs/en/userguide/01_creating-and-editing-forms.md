@@ -44,7 +44,7 @@ Save or publish the form to start editing your new field's properties.
 
 ![Adding fields](_images/add-field.png)
 
-To get details of the available form fields and what they do see [form field type documentation](field-types.md)
+To get details of the available form fields and what they do see [form field type documentation](02_field-types.md)
 
 ## Adding field groups
 
