@@ -134,7 +134,7 @@ Indicates that a file/folder has restricted access and will only be visible to c
 >
 > - FS - Form submission
 
-To get started, create a new **User Defined Form** page in the CMS. See [Creating and editing forms](creating-and-editing-forms)
+To get started, create a new **User Defined Form** page in the CMS. See [Creating and editing forms](01_creating-and-editing-forms.md)
 to learn more. To add a File Upload field to the form, click on the ***Form Fields*** tab in the page editing view.
 Click the ***Add new Field*** button then select **File Upload Field** from the dropdown.
 
