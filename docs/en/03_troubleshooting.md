@@ -10,8 +10,8 @@ Check the below if you have any issues during installation or use
 
 If your project has a custom template for `UserFormsCheckboxSetField.ss` or `UserFormsOptionSetField.ss`, then you will need to ensure they include `$Top.getValidationAttributesHTML().RAW`. See
 
-- [UserFormsCheckboxSetField.ss](../../templates/SilverStripe/UserForms/FormField/UserFormsCheckboxSetField.ss)
-- [UserFormsOptionSetField.ss](../../templates/SilverStripe/UserForms/FormField/UserFormsOptionSetField.ss)
+- [UserFormsCheckboxSetField.ss](https://github.com/silverstripe/silverstripe-userforms/blob/7/templates/SilverStripe/UserForms/FormField/UserFormsCheckboxSetField.ss)
+- [UserFormsOptionSetField.ss](https://github.com/silverstripe/silverstripe-userforms/blob/7/templates/SilverStripe/UserForms/FormField/UserFormsOptionSetField.ss)
 
 ## UserForms `EditableFormField` column clean task
 
