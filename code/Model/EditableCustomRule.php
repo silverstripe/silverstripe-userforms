@@ -224,6 +224,9 @@ class EditableCustomRule extends DataObject
                 break;
         }
 
+        // only apply this rule if the target field is visible
+        $expression = "{$target}.is(':visible') && {$expression}";
+
         $result = [
             'operation' => $expression,
             'event'     => $action,
